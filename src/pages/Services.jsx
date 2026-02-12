@@ -43,7 +43,11 @@ export default function Services() {
   };
 
   return (
-    <div className="py-16 lg:py-24">
+    <div>
+      <div className="bg-green-700 text-white font-bold text-center text-2xl md:text-3xl py-4 px-6">
+        We Service Commercial and Residential Properties
+      </div>
+      <div className="py-16 lg:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Page Header */}
         <motion.div
@@ -148,6 +152,7 @@ export default function Services() {
             </div>
           </div>
         </motion.section>
+      </div>
       </div>
     </div>
   );
