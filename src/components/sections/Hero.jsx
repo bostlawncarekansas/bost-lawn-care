@@ -41,6 +41,15 @@ export default function Hero() {
           </motion.h1>
 
           <motion.p
+            className="text-xl sm:text-2xl font-semibold text-green-400 mb-2"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.3 }}
+          >
+            We Service Commercial and Residential Properties
+          </motion.p>
+
+          <motion.p
             className="text-lg sm:text-xl text-gray-200 mb-8 leading-relaxed"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
